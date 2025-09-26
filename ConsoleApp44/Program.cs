@@ -91,9 +91,8 @@ namespace ReporteroDigital
             {
                 Console.WriteLine("Iniciando descarga de artículo e imágenes...\n");
 
-                // =========================
+               
                 // Iniciar descargas en paralelo
-                // =========================
                 var tareaTexto = reportero.DownloadArticleTextAsync(falla: false); // Cambiar a true para probar excepción
                 var tareaImagenes = reportero.DownloadImageUrlsAsync();
 
